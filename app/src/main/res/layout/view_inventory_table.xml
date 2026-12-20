@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="638dp" android:layout_height="wrap_content" android:orientation="vertical">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:background="@color/navy">
+    <TextView style="@style/HeaderCell" android:text="@string/head_0" android:layout_width="170dp" />
+    <TextView style="@style/HeaderCell" android:text="@string/head_1" android:layout_width="100dp" />
+    <TextView style="@style/HeaderCell" android:text="@string/head_2" android:layout_width="80dp" />
+    <TextView style="@style/HeaderCell" android:text="@string/head_3" android:layout_width="128dp" />
+    <TextView style="@style/HeaderCell" android:text="@string/head_4" android:layout_width="72dp" />
+    <TextView style="@style/HeaderCell" android:text="@string/head_5" android:layout_width="88dp" />
+  </LinearLayout>
+  <LinearLayout android:id="@+id/inventory_rows" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

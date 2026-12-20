@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <color name="navy">#172F3A</color>
+  <color name="teal">#08665E</color>
+  <color name="canvas">#F5F5EF</color>
+  <color name="white">#FFFFFF</color>
+  <color name="ink">#192F37</color>
+  <color name="muted">#4C6067</color>
+  <color name="border">#B7C6C3</color>
+  <color name="gold">#E3B659</color>
+  <color name="danger">#A52C36</color>
+  <color name="pale">#E7F1EE</color>
+</resources>

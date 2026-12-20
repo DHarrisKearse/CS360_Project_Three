@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="16dp">
+      <Button android:id="@+id/back" style="@style/TextButton" android:text="@string/back" android:layout_width="72dp" />
+      <TextView style="@style/Title" android:text="@string/heading_sms_alerts" android:layout_width="0dp" android:layout_weight="1" />
+    </LinearLayout>
+    <TextView style="@style/Title" android:text="@string/sms_title" />
+    <TextView style="@style/Body" android:text="@string/sms_intro" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/panel" android:padding="20dp" android:layout_marginBottom="20dp">
+      <TextView style="@style/Section" android:text="@string/sms_permission_heading" />
+      <TextView style="@style/Body" android:text="@string/sms_status_initial" android:id="@+id/permission_status" android:accessibilityLiveRegion="polite" />
+      <TextView style="@style/Caption" android:text="@string/sms_status_detail" android:id="@+id/permission_detail" />
+      <Button android:id="@+id/allow_sms" style="@style/PrimaryButton" android:text="@string/allow_sms" />
+      <Button android:id="@+id/open_settings" style="@style/SecondaryButton" android:text="@string/open_settings" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/panel" android:padding="20dp" android:layout_marginBottom="20dp">
+      <TextView style="@style/Label" android:text="@string/recipient_phone_label" android:labelFor="@id/recipient_phone" />
+      <EditText android:id="@+id/recipient_phone" style="@style/Input" android:inputType="phone" android:imeOptions="actionDone" />
+      <TextView style="@style/Caption" android:text="@string/recipient_help" />
+      <Switch android:id="@+id/enable_alerts" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp" android:text="@string/enable_alerts" android:textSize="16sp" android:textColor="@color/ink" android:enabled="false" />
+    </LinearLayout>
+    <TextView style="@style/Caption" android:text="@string/sms_example" />
+    <Button android:id="@+id/save_sms" style="@style/PrimaryButton" android:text="@string/save_sms" />
+    <Button android:id="@+id/continue_inventory" style="@style/SecondaryButton" android:text="@string/continue_inventory" />
+  </LinearLayout>
+</ScrollView>

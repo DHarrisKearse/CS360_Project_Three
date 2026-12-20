@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="638dp" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/panel">
+<LinearLayout android:layout_width="170dp" android:layout_height="wrap_content" android:orientation="vertical" android:padding="8dp"><TextView android:id="@+id/row_name" style="@style/Body"/><TextView android:id="@+id/row_status" style="@style/Caption"/></LinearLayout>
+<TextView android:id="@+id/row_sku" style="@style/Cell" android:layout_width="100dp"/>
+<TextView android:id="@+id/row_quantity" style="@style/Cell" android:layout_width="80dp" android:textStyle="bold"/>
+<LinearLayout android:layout_width="128dp" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="4dp"><Button android:id="@+id/row_decrease" style="@style/SecondaryButton" android:layout_width="56dp" android:text="@string/decrease"/><Button android:id="@+id/row_increase" style="@style/SecondaryButton" android:layout_width="56dp" android:layout_marginStart="8dp" android:text="@string/increase"/></LinearLayout>
+<Button android:id="@+id/row_edit" style="@style/TextButton" android:layout_width="72dp" android:text="@string/edit"/><Button android:id="@+id/row_delete" style="@style/TextButton" android:layout_width="88dp" android:text="@string/delete" android:textColor="@color/danger"/>
+</LinearLayout>

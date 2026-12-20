@@ -1,0 +1,9 @@
+<resources>
+    <!-- Modern Android enforces transparent bars; dark icons remain visible on the light canvas. -->
+    <style name="AppTheme" parent="BaseAppTheme">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
